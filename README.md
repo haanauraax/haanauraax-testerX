@@ -9,4 +9,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/manifest.json`
 
-## Siteler (0)
+## Siteler (1)
+- Webteizle — https://webteizle.info
