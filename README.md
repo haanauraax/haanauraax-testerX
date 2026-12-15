@@ -1,4 +1,4 @@
-# TesterX
+# testerX
 
 Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; GitHub Actions her değişiklikte CloudStream ve Nuvio eklentilerini `builds` dalına derler.
 
@@ -10,4 +10,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/manifest.json`
 
 ## Siteler (1)
-- Webteizle — https://webteizle.info
+- Diziyou — https://www.diziyou.love
