@@ -4,9 +4,9 @@
   "name": "Set Film izle",
   "mainUrl": "https://www.setfilmizle.ltd",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Movie", "TvSeries", "Anime", "Documentary"],
   "iconUrl": "",
-  "version": 2,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/?s={query}",
