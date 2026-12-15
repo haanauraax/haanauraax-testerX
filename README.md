@@ -11,4 +11,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax
 
 ## Siteler
 - **Diziyou** — https://www.diziyou.love
+- **Diziyou** — https://hdfilmkedisi.com
 
