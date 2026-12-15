@@ -9,7 +9,6 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/manifest.json`
 
-## Siteler (3)
-- Selcukflix — https://selcukflix.app
+## Siteler (2)
 - Set Film izle — https://www.setfilmizle.ltd
 - Webteizle — https://webteizle.info
