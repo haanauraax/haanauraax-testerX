@@ -21,10 +21,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
-        "fileHash": "sha256-570f3a0b2669274bc8a05646dcc16f50c9e5392e6301ee8c3337af91244b527d",
+        "fileHash": "sha256-690a1917a272f9d120882bbd9f52a01077fa48a563c77bcc8a818207cf052de4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
-        "fileSize": 132741,
+        "fileSize": 132799,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -34,10 +34,10 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 12001,
-        "internalName": "Diziyou2",
-        "description": "Diziyou (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Diziyou2.cs3",
-        "name": "Diziyou2"
+        "version": 12002,
+        "internalName": "HDfilmKedisi",
+        "description": "HDfilm kedisi (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/HDfilmKedisi.cs3",
+        "name": "HDfilmKedisi"
     }
 ]
