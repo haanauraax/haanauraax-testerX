@@ -1,12 +1,11 @@
 {
-  "builtAt": "2026-12-15T02:21:47.603Z",
+  "builtAt": "2026-12-15T02:23:29.176Z",
   "repo": "haanauraax/haanauraax-testerX",
-  "sites": 2,
+  "sites": 1,
   "bundles": 0,
   "cloudstreamModules": [
-    "SetFilmIzle",
     "Webteizle"
   ],
-  "nuvioProviders": 2,
+  "nuvioProviders": 1,
   "errors": []
 }
