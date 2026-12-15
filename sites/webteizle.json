@@ -4,9 +4,9 @@
   "name": "Webteizle",
   "mainUrl": "https://webteizle.info",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Movie", "TvSeries", "Anime", "Documentary"],
   "iconUrl": "",
-  "version": 2,
+  "version": 6,
   "headers": {},
   "search": {
     "url": "{mainUrl}/ || {mainUrl}/yeni-filmler || {mainUrl}/filtre || {mainUrl}/tavsiye-filmler || {mainUrl}/odullu-filmler",
