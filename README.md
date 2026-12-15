@@ -11,4 +11,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 
 ## Siteler (2)
 - Diziyou — https://www.diziyou.love
-- Diziyou — https://hdfilmkedisi.com
+- HDfilm kedisi — https://hdfilmkedisi.com

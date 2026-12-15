@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "diziyou2",
-  "name": "Diziyou",
+  "name": "HDfilm kedisi",
   "mainUrl": "https://hdfilmkedisi.com",
   "lang": "tr",
   "types": ["Movie", "TvSeries"],
   "iconUrl": "",
-  "version": 1,
+  "version": 2,
   "headers": {},
   "search": {
     "url": "{mainUrl}/aranan?q={query}",
