@@ -12,4 +12,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax
 ## Siteler
 - **Selcukflix** — https://selcukflix.app
 - **Set Film izle** — https://www.setfilmizle.ltd
+- **Webteizle** — https://webteizle.info
 
