@@ -10,7 +10,6 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/haanauraax/haa
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/manifest.json`
 
 ## Siteler
-- **Selcukflix** — https://selcukflix.app
 - **Set Film izle** — https://www.setfilmizle.ltd
 - **Webteizle** — https://webteizle.info
 
