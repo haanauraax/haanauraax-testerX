@@ -24,10 +24,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
-        "fileHash": "sha256-24e7e7f7d927e264af56e0fc252bdbef2b9f6093692fc1de959b926f596deee8",
+        "fileHash": "sha256-cce91c50fc5fefeef33a13452e1b77307627ebd819ae32068f787af3fa4c2fb2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
-        "fileSize": 132587,
+        "fileSize": 132637,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -35,9 +35,11 @@
         ],
         "tvTypes": [
             "Movie",
-            "TvSeries"
+            "TvSeries",
+            "Anime",
+            "Documentary"
         ],
-        "version": 12002,
+        "version": 12006,
         "internalName": "Webteizle",
         "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Webteizle.cs3",
