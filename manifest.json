@@ -1,22 +1,21 @@
 {
-  "name": "TesterX",
+  "name": "testerX",
   "version": "2026.12.15",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
   "author": "haanauraax",
   "scrapers": [
     {
-      "id": "webteizle",
-      "name": "Webteizle",
-      "description": "webteizle.info — Pêvek ile üretildi",
-      "version": "12.0.7",
+      "id": "diziyou",
+      "name": "Diziyou",
+      "description": "diziyou.love — Pêvek ile üretildi",
+      "version": "12.0.1",
       "author": "haanauraax",
       "supportedTypes": [
-        "movie",
         "tv"
       ],
-      "filename": "providers/webteizle.js",
+      "filename": "providers/diziyou.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
       "contentLanguage": [
         "tr"
       ],
