@@ -1,0 +1,8 @@
+{
+  "name": "TesterX",
+  "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/plugins.json"
+  ]
+}
