@@ -1,23 +1,22 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
-        "fileHash": "sha256-d9f9cbf8126e41bca82fdbd88c6a506ef55ca3754937a121ec3363e7edc78a44",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=128",
+        "fileHash": "sha256-003822f8560f536a6d4a200983ba7221b593a8e689667943e7e530cef1cbdd87",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
-        "fileSize": 132590,
+        "fileSize": 132373,
         "status": 1,
         "language": "tr",
         "authors": [
             "haanauraax"
         ],
         "tvTypes": [
-            "Movie",
             "TvSeries"
         ],
-        "version": 12007,
-        "internalName": "Webteizle",
-        "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi",
-        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Webteizle.cs3",
-        "name": "Webteizle"
+        "version": 12001,
+        "internalName": "Diziyou",
+        "description": "Diziyou (diziyou.love) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Diziyou.cs3",
+        "name": "Diziyou"
     }
 ]
