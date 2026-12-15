@@ -30,7 +30,7 @@
       "id": "setfilmizle",
       "name": "Set Film izle",
       "description": "setfilmizle.ltd — Pêvek ile üretildi",
-      "version": "12.0.1",
+      "version": "12.0.4",
       "author": "haanauraax",
       "supportedTypes": [
         "movie",
