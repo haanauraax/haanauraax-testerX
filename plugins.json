@@ -18,5 +18,26 @@
         "description": "Diziyou (diziyou.love) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Diziyou.cs3",
         "name": "Diziyou"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
+        "fileHash": "sha256-570f3a0b2669274bc8a05646dcc16f50c9e5392e6301ee8c3337af91244b527d",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
+        "fileSize": 132741,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "haanauraax"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12001,
+        "internalName": "Diziyou2",
+        "description": "Diziyou (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Diziyou2.cs3",
+        "name": "Diziyou2"
     }
 ]
