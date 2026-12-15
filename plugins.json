@@ -1,1 +1,46 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+        "fileHash": "sha256-a0646cb566f3e4da03fd29c7dd645e11622055303c54bdccd684f36986f6fc43",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
+        "fileSize": 132261,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "haanauraax"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 12016,
+        "internalName": "Selcukflix",
+        "description": "Selcukflix (selcukflix.app) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Selcukflix.cs3",
+        "name": "Selcukflix"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=setfilmizle.ltd&sz=128",
+        "fileHash": "sha256-e19cd95c1dc56d83cce6a05150f8fa0438edf780fe4830531f5a071f431f7ab5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
+        "fileSize": 132659,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "haanauraax"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12004,
+        "internalName": "SetFilmIzle",
+        "description": "Set Film izle (setfilmizle.ltd) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/SetFilmIzle.cs3",
+        "name": "SetFilmIzle"
+    }
+]
