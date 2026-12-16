@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/haanauraax/haa
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/manifest.json`
 
 ## Siteler
+- **BelgeselX** — https://belgeselx.com
 - **Diziyou** — https://www.diziyou.love
 - **HDfilm kedisi** — https://hdfilmkedisi.com
 
