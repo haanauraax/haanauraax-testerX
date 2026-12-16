@@ -13,5 +13,5 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - BelgeselX — https://belgeselx.com
 - Diziyou — https://www.diziyou.love
 - HDfilm kedisi — https://hdfilmkedisi.com
+- HDFİLMCEHENNEMİ — https://www.hdfilmcehennemi.nl
 - Webteizle — https://webteizle.info
-- Webteizle — https://www.hdfilmcehennemi.nl

@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "id": "webteizle2",
-  "name": "Webteizle",
+  "name": "HDFİLMCEHENNEMİ",
   "mainUrl": "https://www.hdfilmcehennemi.nl",
   "lang": "tr",
   "types": ["Movie", "TvSeries", "Documentary", "Anime"],
   "iconUrl": "",
-  "version": 3,
+  "version": 4,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search?q={query}",
