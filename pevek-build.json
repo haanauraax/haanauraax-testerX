@@ -1,14 +1,15 @@
 {
-  "builtAt": "2026-12-16T00:03:19.698Z",
+  "builtAt": "2026-12-16T00:06:17.034Z",
   "repo": "haanauraax/haanauraax-testerX",
-  "sites": 4,
+  "sites": 5,
   "bundles": 0,
   "cloudstreamModules": [
     "BelgeselX",
     "Diziyou",
     "HDfilmKedisi",
-    "Webteizle"
+    "Webteizle",
+    "Webteizle2"
   ],
-  "nuvioProviders": 4,
+  "nuvioProviders": 5,
   "errors": []
 }
