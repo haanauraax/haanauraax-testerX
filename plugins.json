@@ -61,5 +61,28 @@
         "description": "HDfilm kedisi (hdfilmkedisi.com) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/HDfilmKedisi.cs3",
         "name": "HDfilmKedisi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
+        "fileHash": "sha256-d0f2bc5e9ff9bdfca121df52b84053b3ed588ec8c83f4104dcf389cba445638e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
+        "fileSize": 132578,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "haanauraax"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12007,
+        "internalName": "Webteizle",
+        "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Webteizle.cs3",
+        "name": "Webteizle"
     }
 ]
