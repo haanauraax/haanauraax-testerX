@@ -13,6 +13,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax
 - **BelgeselX** — https://belgeselx.com
 - **Diziyou** — https://www.diziyou.love
 - **HDfilm kedisi** — https://hdfilmkedisi.com
+- **Sovietmoviesonline** — https://sovietmoviesonline.com
 - **Webteizle** — https://webteizle.info
 - **HDFİLMCEHENNEMİ** — https://www.hdfilmcehennemi.nl
 - **WeTV** — https://wetv.vip

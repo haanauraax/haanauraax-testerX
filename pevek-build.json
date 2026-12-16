@@ -1,16 +1,17 @@
 {
-  "builtAt": "2026-12-16T00:20:41.044Z",
+  "builtAt": "2026-12-16T00:27:07.573Z",
   "repo": "haanauraax/haanauraax-testerX",
-  "sites": 6,
+  "sites": 7,
   "bundles": 0,
   "cloudstreamModules": [
     "BelgeselX",
     "Diziyou",
     "HDfilmKedisi",
+    "Sovietmoviesonline",
     "Webteizle",
     "HDFILMCEHENNEMI",
     "WeTV"
   ],
-  "nuvioProviders": 6,
+  "nuvioProviders": 7,
   "errors": []
 }
