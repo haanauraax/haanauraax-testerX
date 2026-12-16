@@ -9,7 +9,8 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/manifest.json`
 
-## Siteler (3)
+## Siteler (4)
 - BelgeselX — https://belgeselx.com
 - Diziyou — https://www.diziyou.love
 - HDfilm kedisi — https://hdfilmkedisi.com
+- Webteizle — https://webteizle.info
