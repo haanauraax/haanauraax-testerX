@@ -15,4 +15,5 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/haanauraax
 - **HDfilm kedisi** — https://hdfilmkedisi.com
 - **Webteizle** — https://webteizle.info
 - **HDFİLMCEHENNEMİ** — https://www.hdfilmcehennemi.nl
+- **WeTV** — https://wetv.vip
 
