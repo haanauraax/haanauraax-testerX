@@ -107,5 +107,27 @@
         "description": "Webteizle (webteizle.info) \u2014 P\u00eavek ile \u00fcretildi",
         "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Webteizle.cs3",
         "name": "Webteizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=wetv.vip&sz=128",
+        "fileHash": "sha256-03e2b170e9447503dc87a9fb00bced06c42b266b18065d4a8f34be5ce7b7c334",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
+        "fileSize": 132338,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "haanauraax"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime"
+        ],
+        "version": 12002,
+        "internalName": "WeTV",
+        "description": "WeTV (wetv.vip) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/WeTV.cs3",
+        "name": "WeTV"
     }
 ]
