@@ -86,6 +86,29 @@
         "name": "HDfilmKedisi"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sovietmoviesonline.com&sz=128",
+        "fileHash": "sha256-3f716996f89cbf3b0c5bce238d866382d43d548ba9fa37d000652710076963bd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
+        "fileSize": 132818,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "haanauraax"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 12003,
+        "internalName": "Sovietmoviesonline",
+        "description": "Sovietmoviesonline (sovietmoviesonline.com) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/Sovietmoviesonline.cs3",
+        "name": "Sovietmoviesonline"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle.info&sz=128",
         "fileHash": "sha256-d0f2bc5e9ff9bdfca121df52b84053b3ed588ec8c83f4104dcf389cba445638e",
         "apiVersion": 1,
