@@ -42,6 +42,29 @@
         "name": "Diziyou"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-3bd1e3522d3364a1c03b37ca760787013e4558c3ac99915e658f8573f0b6b158",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/haanauraax/haanauraax-testerX",
+        "fileSize": 132828,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "haanauraax"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Documentary",
+            "Anime"
+        ],
+        "version": 12004,
+        "internalName": "HDFILMCEHENNEMI",
+        "description": "HDF\u0130LMCEHENNEM\u0130 (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi",
+        "url": "https://raw.githubusercontent.com/haanauraax/haanauraax-testerX/builds/HDFILMCEHENNEMI.cs3",
+        "name": "HDFILMCEHENNEMI"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmkedisi.com&sz=128",
         "fileHash": "sha256-690a1917a272f9d120882bbd9f52a01077fa48a563c77bcc8a818207cf052de4",
         "apiVersion": 1,
